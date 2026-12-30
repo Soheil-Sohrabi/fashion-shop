@@ -21,7 +21,7 @@ Every card has quick-add sizes and a heart, favourites get their own section, an
 
 ## Built with
 
-HTML, CSS, JavaScript (designed in Figma)
+HTML, CSS, JavaScript (from a Figma Community design)
 
 ## Run it on your computer
 
@@ -37,6 +37,10 @@ npx serve .
 |---|---|
 | `img/` | images |
 | `index.html` | the page |
+
+## Design credit
+
+Design: [Shopping Website](https://www.figma.com/community/file/1135871952737326157) by **Nickelfox Design**, from Figma Community, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed and turned into a working site in code.
 
 ## Author
 
